@@ -1,0 +1,1 @@
+{"tokenized_text": ["Steve", "Jobs", "founded", "Apple", "."], "ner": [[0, 1, "PERSON"], [3, 3, "ORG"]], "relations": [{"head": {"position": [0, 1], "label": "PERSON"}, "tail": {"position": [3, 3], "label": "ORG"}, "label": "P112", "relation_text": "founded by"}]}

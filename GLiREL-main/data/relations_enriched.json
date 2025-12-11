@@ -1,0 +1,990 @@
+{
+  "founder": {
+    "name": "founder",
+    "definition": "A person who establishes an organization, company, or institution."
+  },
+  "CEO": {
+    "name": "CEO",
+    "definition": "The highest-ranking person in a company or other institution, responsible for making managerial decisions."
+  },
+  "subsidiary": {
+    "name": "subsidiary",
+    "definition": "A company that is owned or controlled by another company."
+  },
+  "born in": {
+    "name": "place of birth",
+    "definition": "The location where the subject was born."
+  },
+  "owned by": {
+    "name": "owned by",
+    "definition": "The owner of the company or organization."
+  },
+  "spouse": {
+    "name": "spouse",
+    "definition": "The person to whom the subject is married."
+  },
+  "P38": {
+    "name": "P38",
+    "definition": "The relation describing P38 between two entities."
+  },
+  "facet of": {
+    "name": "facet of",
+    "definition": "The relation describing facet of between two entities."
+  },
+  "notable work": {
+    "name": "notable work",
+    "definition": "The relation describing notable work between two entities."
+  },
+  "cast member": {
+    "name": "cast member",
+    "definition": "The relation describing cast member between two entities."
+  },
+  "P408": {
+    "name": "P408",
+    "definition": "The relation describing P408 between two entities."
+  },
+  "P1654": {
+    "name": "P1654",
+    "definition": "The relation describing P1654 between two entities."
+  },
+  "based on": {
+    "name": "based on",
+    "definition": "The relation describing based on between two entities."
+  },
+  "P177": {
+    "name": "P177",
+    "definition": "The relation describing P177 between two entities."
+  },
+  "original broadcaster": {
+    "name": "original broadcaster",
+    "definition": "The relation describing original broadcaster between two entities."
+  },
+  "member of sports team": {
+    "name": "member of sports team",
+    "definition": "The relation describing member of sports team between two entities."
+  },
+  "production company": {
+    "name": "production company",
+    "definition": "The relation describing production company between two entities."
+  },
+  "publisher": {
+    "name": "publisher",
+    "definition": "The relation describing publisher between two entities."
+  },
+  "capital": {
+    "name": "capital",
+    "definition": "The relation describing capital between two entities."
+  },
+  "P825": {
+    "name": "P825",
+    "definition": "The relation describing P825 between two entities."
+  },
+  "P111": {
+    "name": "P111",
+    "definition": "The relation describing P111 between two entities."
+  },
+  "P790": {
+    "name": "P790",
+    "definition": "The relation describing P790 between two entities."
+  },
+  "field of work": {
+    "name": "field of work",
+    "definition": "The relation describing field of work between two entities."
+  },
+  "shares border with": {
+    "name": "shares border with",
+    "definition": "The relation describing shares border with between two entities."
+  },
+  "P611": {
+    "name": "P611",
+    "definition": "The relation describing P611 between two entities."
+  },
+  "sports discipline competed in": {
+    "name": "sports discipline competed in",
+    "definition": "The relation describing sports discipline competed in between two entities."
+  },
+  "P1479": {
+    "name": "P1479",
+    "definition": "The relation describing P1479 between two entities."
+  },
+  "P1731": {
+    "name": "P1731",
+    "definition": "The relation describing P1731 between two entities."
+  },
+  "P765": {
+    "name": "P765",
+    "definition": "The relation describing P765 between two entities."
+  },
+  "P1434": {
+    "name": "P1434",
+    "definition": "The relation describing P1434 between two entities."
+  },
+  "official language": {
+    "name": "official language",
+    "definition": "The relation describing official language between two entities."
+  },
+  "applies to jurisdiction": {
+    "name": "applies to jurisdiction",
+    "definition": "The relation describing applies to jurisdiction between two entities."
+  },
+  "developer": {
+    "name": "developer",
+    "definition": "The relation describing developer between two entities."
+  },
+  "lyrics by": {
+    "name": "lyrics by",
+    "definition": "The relation describing lyrics by between two entities."
+  },
+  "P306": {
+    "name": "P306",
+    "definition": "The relation describing P306 between two entities."
+  },
+  "located in the administrative territorial entity": {
+    "name": "located in the administrative territorial entity",
+    "definition": "The relation describing located in the administrative territorial entity between two entities."
+  },
+  "subclass of": {
+    "name": "subclass of",
+    "definition": "The relation describing subclass of between two entities."
+  },
+  "creator": {
+    "name": "creator",
+    "definition": "The relation describing creator between two entities."
+  },
+  "licensed to broadcast to": {
+    "name": "licensed to broadcast to",
+    "definition": "The relation describing licensed to broadcast to between two entities."
+  },
+  "P98": {
+    "name": "P98",
+    "definition": "The relation describing P98 between two entities."
+  },
+  "product or material produced": {
+    "name": "product or material produced",
+    "definition": "The relation describing product or material produced between two entities."
+  },
+  "characters": {
+    "name": "characters",
+    "definition": "The relation describing characters between two entities."
+  },
+  "place of birth": {
+    "name": "place of birth",
+    "definition": "The relation describing place of birth between two entities."
+  },
+  "member of": {
+    "name": "member of",
+    "definition": "The relation describing member of between two entities."
+  },
+  "P726": {
+    "name": "P726",
+    "definition": "The relation describing P726 between two entities."
+  },
+  "P629": {
+    "name": "P629",
+    "definition": "The relation describing P629 between two entities."
+  },
+  "follows": {
+    "name": "follows",
+    "definition": "The relation describing follows between two entities."
+  },
+  "location": {
+    "name": "location",
+    "definition": "The relation describing location between two entities."
+  },
+  "P669": {
+    "name": "P669",
+    "definition": "The relation describing P669 between two entities."
+  },
+  "military branch": {
+    "name": "military branch",
+    "definition": "The relation describing military branch between two entities."
+  },
+  "country of citizenship": {
+    "name": "country of citizenship",
+    "definition": "The relation describing country of citizenship between two entities."
+  },
+  "winner": {
+    "name": "winner",
+    "definition": "The relation describing winner between two entities."
+  },
+  "P9": {
+    "name": "P9",
+    "definition": "The relation describing P9 between two entities."
+  },
+  "P113": {
+    "name": "P113",
+    "definition": "The relation describing P113 between two entities."
+  },
+  "P2098": {
+    "name": "P2098",
+    "definition": "The relation describing P2098 between two entities."
+  },
+  "P61": {
+    "name": "P61",
+    "definition": "The relation describing P61 between two entities."
+  },
+  "P1416": {
+    "name": "P1416",
+    "definition": "The relation describing P1416 between two entities."
+  },
+  "P2348": {
+    "name": "P2348",
+    "definition": "The relation describing P2348 between two entities."
+  },
+  "P501": {
+    "name": "P501",
+    "definition": "The relation describing P501 between two entities."
+  },
+  "P1327": {
+    "name": "P1327",
+    "definition": "The relation describing P1327 between two entities."
+  },
+  "P263": {
+    "name": "P263",
+    "definition": "The relation describing P263 between two entities."
+  },
+  "heritage designation": {
+    "name": "heritage designation",
+    "definition": "The relation describing heritage designation between two entities."
+  },
+  "P457": {
+    "name": "P457",
+    "definition": "The relation describing P457 between two entities."
+  },
+  "league": {
+    "name": "league",
+    "definition": "The relation describing league between two entities."
+  },
+  "date of death": {
+    "name": "date of death",
+    "definition": "The relation describing date of death between two entities."
+  },
+  "P114": {
+    "name": "P114",
+    "definition": "The relation describing P114 between two entities."
+  },
+  "P1313": {
+    "name": "P1313",
+    "definition": "The relation describing P1313 between two entities."
+  },
+  "P915": {
+    "name": "P915",
+    "definition": "The relation describing P915 between two entities."
+  },
+  "movement": {
+    "name": "movement",
+    "definition": "The relation describing movement between two entities."
+  },
+  "P1050": {
+    "name": "P1050",
+    "definition": "The relation describing P1050 between two entities."
+  },
+  "sport": {
+    "name": "sport",
+    "definition": "The relation describing sport between two entities."
+  },
+  "platform": {
+    "name": "platform",
+    "definition": "The relation describing platform between two entities."
+  },
+  "P512": {
+    "name": "P512",
+    "definition": "The relation describing P512 between two entities."
+  },
+  "position held": {
+    "name": "position held",
+    "definition": "The relation describing position held between two entities."
+  },
+  "P7": {
+    "name": "P7",
+    "definition": "The relation describing P7 between two entities."
+  },
+  "given name": {
+    "name": "given name",
+    "definition": "The relation describing given name between two entities."
+  },
+  "P287": {
+    "name": "P287",
+    "definition": "The relation describing P287 between two entities."
+  },
+  "P195": {
+    "name": "P195",
+    "definition": "The relation describing P195 between two entities."
+  },
+  "P610": {
+    "name": "P610",
+    "definition": "The relation describing P610 between two entities."
+  },
+  "part of the series": {
+    "name": "part of the series",
+    "definition": "The relation describing part of the series between two entities."
+  },
+  "P110": {
+    "name": "P110",
+    "definition": "The relation describing P110 between two entities."
+  },
+  "father": {
+    "name": "father",
+    "definition": "The relation describing father between two entities."
+  },
+  "P184": {
+    "name": "P184",
+    "definition": "The relation describing P184 between two entities."
+  },
+  "P1411": {
+    "name": "P1411",
+    "definition": "The relation describing P1411 between two entities."
+  },
+  "P1619": {
+    "name": "P1619",
+    "definition": "The relation describing P1619 between two entities."
+  },
+  "P1622": {
+    "name": "P1622",
+    "definition": "The relation describing P1622 between two entities."
+  },
+  "different from": {
+    "name": "different from",
+    "definition": "The relation describing different from between two entities."
+  },
+  "student": {
+    "name": "student",
+    "definition": "The relation describing student between two entities."
+  },
+  "P1038": {
+    "name": "P1038",
+    "definition": "The relation describing P1038 between two entities."
+  },
+  "P945": {
+    "name": "P945",
+    "definition": "The relation describing P945 between two entities."
+  },
+  "P793": {
+    "name": "P793",
+    "definition": "The relation describing P793 between two entities."
+  },
+  "organization directed from the office or person": {
+    "name": "organization directed from the office or person",
+    "definition": "The relation describing organization directed from the office or person between two entities."
+  },
+  "narrative location": {
+    "name": "narrative location",
+    "definition": "The relation describing narrative location between two entities."
+  },
+  "inception": {
+    "name": "inception",
+    "definition": "The relation describing inception between two entities."
+  },
+  "P275": {
+    "name": "P275",
+    "definition": "The relation describing P275 between two entities."
+  },
+  "family": {
+    "name": "family",
+    "definition": "The relation describing family between two entities."
+  },
+  "from narrative universe": {
+    "name": "from narrative universe",
+    "definition": "The relation describing from narrative universe between two entities."
+  },
+  "composer": {
+    "name": "composer",
+    "definition": "The relation describing composer between two entities."
+  },
+  "said to be the same as": {
+    "name": "said to be the same as",
+    "definition": "The relation describing said to be the same as between two entities."
+  },
+  "located in or next to body of water": {
+    "name": "located in or next to body of water",
+    "definition": "The relation describing located in or next to body of water between two entities."
+  },
+  "P559": {
+    "name": "P559",
+    "definition": "The relation describing P559 between two entities."
+  },
+  "lowest point": {
+    "name": "lowest point",
+    "definition": "The relation describing lowest point between two entities."
+  },
+  "field of this occupation": {
+    "name": "field of this occupation",
+    "definition": "The relation describing field of this occupation between two entities."
+  },
+  "P807": {
+    "name": "P807",
+    "definition": "The relation describing P807 between two entities."
+  },
+  "P119": {
+    "name": "P119",
+    "definition": "The relation describing P119 between two entities."
+  },
+  "P1809": {
+    "name": "P1809",
+    "definition": "The relation describing P1809 between two entities."
+  },
+  "P407": {
+    "name": "P407",
+    "definition": "The relation describing P407 between two entities."
+  },
+  "publication date": {
+    "name": "publication date",
+    "definition": "The relation describing publication date between two entities."
+  },
+  "P87": {
+    "name": "P87",
+    "definition": "The relation describing P87 between two entities."
+  },
+  "P2512": {
+    "name": "P2512",
+    "definition": "The relation describing P2512 between two entities."
+  },
+  "P410": {
+    "name": "P410",
+    "definition": "The relation describing P410 between two entities."
+  },
+  "twinned administrative body": {
+    "name": "twinned administrative body",
+    "definition": "The relation describing twinned administrative body between two entities."
+  },
+  "part of": {
+    "name": "part of",
+    "definition": "The relation describing part of between two entities."
+  },
+  "P509": {
+    "name": "P509",
+    "definition": "The relation describing P509 between two entities."
+  },
+  "P2578": {
+    "name": "P2578",
+    "definition": "The relation describing P2578 between two entities."
+  },
+  "P1557": {
+    "name": "P1557",
+    "definition": "The relation describing P1557 between two entities."
+  },
+  "P1811": {
+    "name": "P1811",
+    "definition": "The relation describing P1811 between two entities."
+  },
+  "P149": {
+    "name": "P149",
+    "definition": "The relation describing P149 between two entities."
+  },
+  "P237": {
+    "name": "P237",
+    "definition": "The relation describing P237 between two entities."
+  },
+  "P1142": {
+    "name": "P1142",
+    "definition": "The relation describing P1142 between two entities."
+  },
+  "P826": {
+    "name": "P826",
+    "definition": "The relation describing P826 between two entities."
+  },
+  "instance of": {
+    "name": "instance of",
+    "definition": "The relation describing instance of between two entities."
+  },
+  "P451": {
+    "name": "P451",
+    "definition": "The relation describing P451 between two entities."
+  },
+  "P740": {
+    "name": "P740",
+    "definition": "The relation describing P740 between two entities."
+  },
+  "P870": {
+    "name": "P870",
+    "definition": "The relation describing P870 between two entities."
+  },
+  "P729": {
+    "name": "P729",
+    "definition": "The relation describing P729 between two entities."
+  },
+  "material used": {
+    "name": "material used",
+    "definition": "The relation describing material used between two entities."
+  },
+  "occupant": {
+    "name": "occupant",
+    "definition": "The relation describing occupant between two entities."
+  },
+  "languages spoken, written or signed": {
+    "name": "languages spoken, written or signed",
+    "definition": "The relation describing languages spoken, written or signed between two entities."
+  },
+  "child": {
+    "name": "child",
+    "definition": "The relation describing child between two entities."
+  },
+  "P180": {
+    "name": "P180",
+    "definition": "The relation describing P180 between two entities."
+  },
+  "P415": {
+    "name": "P415",
+    "definition": "The relation describing P415 between two entities."
+  },
+  "P6": {
+    "name": "P6",
+    "definition": "The relation describing P6 between two entities."
+  },
+  "P748": {
+    "name": "P748",
+    "definition": "The relation describing P748 between two entities."
+  },
+  "P885": {
+    "name": "P885",
+    "definition": "The relation describing P885 between two entities."
+  },
+  "instrument": {
+    "name": "instrument",
+    "definition": "The relation describing instrument between two entities."
+  },
+  "member of political party": {
+    "name": "member of political party",
+    "definition": "The relation describing member of political party between two entities."
+  },
+  "P1431": {
+    "name": "P1431",
+    "definition": "The relation describing P1431 between two entities."
+  },
+  "industry": {
+    "name": "industry",
+    "definition": "The relation describing industry between two entities."
+  },
+  "continent": {
+    "name": "continent",
+    "definition": "The relation describing continent between two entities."
+  },
+  "P1027": {
+    "name": "P1027",
+    "definition": "The relation describing P1027 between two entities."
+  },
+  "P1532": {
+    "name": "P1532",
+    "definition": "The relation describing P1532 between two entities."
+  },
+  "producer": {
+    "name": "producer",
+    "definition": "The relation describing producer between two entities."
+  },
+  "headquarters location": {
+    "name": "headquarters location",
+    "definition": "The relation describing headquarters location between two entities."
+  },
+  "P1192": {
+    "name": "P1192",
+    "definition": "The relation describing P1192 between two entities."
+  },
+  "P2541": {
+    "name": "P2541",
+    "definition": "The relation describing P2541 between two entities."
+  },
+  "located on terrain feature": {
+    "name": "located on terrain feature",
+    "definition": "The relation describing located on terrain feature between two entities."
+  },
+  "P1049": {
+    "name": "P1049",
+    "definition": "The relation describing P1049 between two entities."
+  },
+  "has quality": {
+    "name": "has quality",
+    "definition": "The relation describing has quality between two entities."
+  },
+  "P157": {
+    "name": "P157",
+    "definition": "The relation describing P157 between two entities."
+  },
+  "P172": {
+    "name": "P172",
+    "definition": "The relation describing P172 between two entities."
+  },
+  "P1191": {
+    "name": "P1191",
+    "definition": "The relation describing P1191 between two entities."
+  },
+  "named after": {
+    "name": "named after",
+    "definition": "The relation describing named after between two entities."
+  },
+  "P522": {
+    "name": "P522",
+    "definition": "The relation describing P522 between two entities."
+  },
+  "P2670": {
+    "name": "P2670",
+    "definition": "The relation describing P2670 between two entities."
+  },
+  "located on astronomical location": {
+    "name": "located on astronomical location",
+    "definition": "The relation describing located on astronomical location between two entities."
+  },
+  "P199": {
+    "name": "P199",
+    "definition": "The relation describing P199 between two entities."
+  },
+  "P1336": {
+    "name": "P1336",
+    "definition": "The relation describing P1336 between two entities."
+  },
+  "P750": {
+    "name": "P750",
+    "definition": "The relation describing P750 between two entities."
+  },
+  "author": {
+    "name": "author",
+    "definition": "The relation describing author between two entities."
+  },
+  "P406": {
+    "name": "P406",
+    "definition": "The relation describing P406 between two entities."
+  },
+  "P126": {
+    "name": "P126",
+    "definition": "The relation describing P126 between two entities."
+  },
+  "P1962": {
+    "name": "P1962",
+    "definition": "The relation describing P1962 between two entities."
+  },
+  "P462": {
+    "name": "P462",
+    "definition": "The relation describing P462 between two entities."
+  },
+  "P1196": {
+    "name": "P1196",
+    "definition": "The relation describing P1196 between two entities."
+  },
+  "P277": {
+    "name": "P277",
+    "definition": "The relation describing P277 between two entities."
+  },
+  "country of origin": {
+    "name": "country of origin",
+    "definition": "The relation describing country of origin between two entities."
+  },
+  "P169": {
+    "name": "P169",
+    "definition": "The relation describing P169 between two entities."
+  },
+  "P197": {
+    "name": "P197",
+    "definition": "The relation describing P197 between two entities."
+  },
+  "screenwriter": {
+    "name": "screenwriter",
+    "definition": "The relation describing screenwriter between two entities."
+  },
+  "influenced by": {
+    "name": "influenced by",
+    "definition": "The relation describing influenced by between two entities."
+  },
+  "record label": {
+    "name": "record label",
+    "definition": "The relation describing record label between two entities."
+  },
+  "P282": {
+    "name": "P282",
+    "definition": "The relation describing P282 between two entities."
+  },
+  "replaces": {
+    "name": "replaces",
+    "definition": "The relation describing replaces between two entities."
+  },
+  "residence": {
+    "name": "residence",
+    "definition": "The relation describing residence between two entities."
+  },
+  "P286": {
+    "name": "P286",
+    "definition": "The relation describing P286 between two entities."
+  },
+  "is a list of": {
+    "name": "is a list of",
+    "definition": "The relation describing is a list of between two entities."
+  },
+  "P1990": {
+    "name": "P1990",
+    "definition": "The relation describing P1990 between two entities."
+  },
+  "family name": {
+    "name": "family name",
+    "definition": "The relation describing family name between two entities."
+  },
+  "P196": {
+    "name": "P196",
+    "definition": "The relation describing P196 between two entities."
+  },
+  "P541": {
+    "name": "P541",
+    "definition": "The relation describing P541 between two entities."
+  },
+  "P291": {
+    "name": "P291",
+    "definition": "The relation describing P291 between two entities."
+  },
+  "mouth of the watercourse": {
+    "name": "mouth of the watercourse",
+    "definition": "The relation describing mouth of the watercourse between two entities."
+  },
+  "P1018": {
+    "name": "P1018",
+    "definition": "The relation describing P1018 between two entities."
+  },
+  "P194": {
+    "name": "P194",
+    "definition": "The relation describing P194 between two entities."
+  },
+  "P725": {
+    "name": "P725",
+    "definition": "The relation describing P725 between two entities."
+  },
+  "position played on team / speciality": {
+    "name": "position played on team / speciality",
+    "definition": "The relation describing position played on team / speciality between two entities."
+  },
+  "P708": {
+    "name": "P708",
+    "definition": "The relation describing P708 between two entities."
+  },
+  "country": {
+    "name": "country",
+    "definition": "The relation describing country between two entities."
+  },
+  "place of death": {
+    "name": "place of death",
+    "definition": "The relation describing place of death between two entities."
+  },
+  "performer": {
+    "name": "performer",
+    "definition": "The relation describing performer between two entities."
+  },
+  "manufacturer": {
+    "name": "manufacturer",
+    "definition": "The relation describing manufacturer between two entities."
+  },
+  "P941": {
+    "name": "P941",
+    "definition": "The relation describing P941 between two entities."
+  },
+  "main subject": {
+    "name": "main subject",
+    "definition": "The relation describing main subject between two entities."
+  },
+  "opposite of": {
+    "name": "opposite of",
+    "definition": "The relation describing opposite of between two entities."
+  },
+  "P115": {
+    "name": "P115",
+    "definition": "The relation describing P115 between two entities."
+  },
+  "P1535": {
+    "name": "P1535",
+    "definition": "The relation describing P1535 between two entities."
+  },
+  "conflict": {
+    "name": "conflict",
+    "definition": "The relation describing conflict between two entities."
+  },
+  "P1268": {
+    "name": "P1268",
+    "definition": "The relation describing P1268 between two entities."
+  },
+  "work location": {
+    "name": "work location",
+    "definition": "The relation describing work location between two entities."
+  },
+  "P103": {
+    "name": "P103",
+    "definition": "The relation describing P103 between two entities."
+  },
+  "P91": {
+    "name": "P91",
+    "definition": "The relation describing P91 between two entities."
+  },
+  "date of birth": {
+    "name": "date of birth",
+    "definition": "The relation describing date of birth between two entities."
+  },
+  "P437": {
+    "name": "P437",
+    "definition": "The relation describing P437 between two entities."
+  },
+  "P205": {
+    "name": "P205",
+    "definition": "The relation describing P205 between two entities."
+  },
+  "P84": {
+    "name": "P84",
+    "definition": "The relation describing P84 between two entities."
+  },
+  "P1312": {
+    "name": "P1312",
+    "definition": "The relation describing P1312 between two entities."
+  },
+  "P575": {
+    "name": "P575",
+    "definition": "The relation describing P575 between two entities."
+  },
+  "P1885": {
+    "name": "P1885",
+    "definition": "The relation describing P1885 between two entities."
+  },
+  "employer": {
+    "name": "employer",
+    "definition": "The relation describing employer between two entities."
+  },
+  "mother": {
+    "name": "mother",
+    "definition": "The relation describing mother between two entities."
+  },
+  "contains administrative territorial entity": {
+    "name": "contains administrative territorial entity",
+    "definition": "The relation describing contains administrative territorial entity between two entities."
+  },
+  "P553": {
+    "name": "P553",
+    "definition": "The relation describing P553 between two entities."
+  },
+  "P208": {
+    "name": "P208",
+    "definition": "The relation describing P208 between two entities."
+  },
+  "original language of film or TV show": {
+    "name": "original language of film or TV show",
+    "definition": "The relation describing original language of film or TV show between two entities."
+  },
+  "P97": {
+    "name": "P97",
+    "definition": "The relation describing P97 between two entities."
+  },
+  "P2079": {
+    "name": "P2079",
+    "definition": "The relation describing P2079 between two entities."
+  },
+  "founded by": {
+    "name": "founded by",
+    "definition": "The relation describing founded by between two entities."
+  },
+  "director": {
+    "name": "director",
+    "definition": "The relation describing director between two entities."
+  },
+  "item operated": {
+    "name": "item operated",
+    "definition": "The relation describing item operated between two entities."
+  },
+  "P1433": {
+    "name": "P1433",
+    "definition": "The relation describing P1433 between two entities."
+  },
+  "P344": {
+    "name": "P344",
+    "definition": "The relation describing P344 between two entities."
+  },
+  "P767": {
+    "name": "P767",
+    "definition": "The relation describing P767 between two entities."
+  },
+  "successful candidate": {
+    "name": "successful candidate",
+    "definition": "The relation describing successful candidate between two entities."
+  },
+  "P122": {
+    "name": "P122",
+    "definition": "The relation describing P122 between two entities."
+  },
+  "use": {
+    "name": "use",
+    "definition": "The relation describing use between two entities."
+  },
+  "religion": {
+    "name": "religion",
+    "definition": "The relation describing religion between two entities."
+  },
+  "P664": {
+    "name": "P664",
+    "definition": "The relation describing P664 between two entities."
+  },
+  "constellation": {
+    "name": "constellation",
+    "definition": "The relation describing constellation between two entities."
+  },
+  "P411": {
+    "name": "P411",
+    "definition": "The relation describing P411 between two entities."
+  },
+  "educated at": {
+    "name": "educated at",
+    "definition": "The relation describing educated at between two entities."
+  },
+  "P189": {
+    "name": "P189",
+    "definition": "The relation describing P189 between two entities."
+  },
+  "drafted by": {
+    "name": "drafted by",
+    "definition": "The relation describing drafted by between two entities."
+  },
+  "P371": {
+    "name": "P371",
+    "definition": "The relation describing P371 between two entities."
+  },
+  "P1891": {
+    "name": "P1891",
+    "definition": "The relation describing P1891 between two entities."
+  },
+  "connecting line": {
+    "name": "connecting line",
+    "definition": "The relation describing connecting line between two entities."
+  },
+  "P375": {
+    "name": "P375",
+    "definition": "The relation describing P375 between two entities."
+  },
+  "P831": {
+    "name": "P831",
+    "definition": "The relation describing P831 between two entities."
+  },
+  "parent astronomical body": {
+    "name": "parent astronomical body",
+    "definition": "The relation describing parent astronomical body between two entities."
+  },
+  "award received": {
+    "name": "award received",
+    "definition": "The relation describing award received between two entities."
+  },
+  "genre": {
+    "name": "genre",
+    "definition": "The relation describing genre between two entities."
+  },
+  "participant of": {
+    "name": "participant of",
+    "definition": "The relation describing participant of between two entities."
+  },
+  "voice type": {
+    "name": "voice type",
+    "definition": "The relation describing voice type between two entities."
+  },
+  "diplomatic relation": {
+    "name": "diplomatic relation",
+    "definition": "The relation describing diplomatic relation between two entities."
+  },
+  "occupation": {
+    "name": "occupation",
+    "definition": "The relation describing occupation between two entities."
+  },
+  "P35": {
+    "name": "P35",
+    "definition": "The relation describing P35 between two entities."
+  },
+  "P289": {
+    "name": "P289",
+    "definition": "The relation describing P289 between two entities."
+  }
+}
